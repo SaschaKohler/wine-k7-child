@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="de">
+<!--
+    EMAIL SUBJECT: Bestätigung Ihrer Anfrage - Wir melden uns innerhalb von 24h
+    
+    Für Make.com: Verwenden Sie dieses Subject im Email-Modul
+    Alternative Subjects:
+    - "Ihre Anfrage bei Sascha Kohler - Bestätigung"
+    - "Danke für Ihre Nachricht - Wir sind für Sie da"
+    - "Bestätigung: Ihre Kontaktanfrage wurde empfangen"
+-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bestätigung Ihrer Kontaktanfrage - Sascha Kohler</title>
+    <style>
+        /* Reset Styles */
+        body, table, td, a {
+            -webkit-text-size-adjust: 100%;
+            -ms-text-size-adjust: 100%;
+        }
+        table, td {
+            mso-table-lspace: 0pt;
+            mso-table-rspace: 0pt;
+        }
+        img {
+            -ms-interpolation-mode: bicubic;
+            border: 0;
+            height: auto;
+            line-height: 100%;
+            outline: none;
+            text-decoration: none;
+        }
+        
+        /* Body Styles */
+        body {
+            margin: 0;
+            padding: 0;
+            width: 100% !important;
+            height: 100% !important;
+            background-color: #0a0a0a;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+        }
+        
+        /* Container */
+        .email-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: #1a1a1a;
+        }
+        
+        /* Header */
+        .email-header {
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+            padding: 40px 30px;
+            text-align: center;
+            border-bottom: 3px solid #f59e0b;
+        }
+        
+        .logo-container {
+            margin-bottom: 20px;
+        }
+        
+        .logo {
+            width: 80px;
+            height: 80px;
+        }
+        
+        .company-name {
+            color: #ededed;
+            font-size: 28px;
+            font-weight: 700;
+            margin: 15px 0 5px 0;
+            letter-spacing: 1px;
+        }
+        
+        .tagline {
+            color: #f59e0b;
+            font-size: 14px;
+            font-weight: 500;
+            letter-spacing: 1px;
+        }
+        
+        .tagline .highlight {
+            color: #10b981;
+        }
+        
+        /* Content */
+        .email-content {
+            padding: 40px 30px;
+            color: #ededed;
+        }
+        
+        .greeting {
+            font-size: 24px;
+            font-weight: 600;
+            color: #ededed;
+            margin-bottom: 20px;
+        }
+        
+        .message {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #ededed;
+            margin-bottom: 20px;
+        }
+        
+        .highlight-box {
+            background: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+            border-radius: 12px;
+            padding: 25px;
+            margin: 30px 0;
+            text-align: center;
+        }
+        
+        .highlight-box h2 {
+            color: #0a0a0a;
+            font-size: 20px;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+        }
+        
+        .highlight-box p {
+            color: #0a0a0a;
+            font-size: 16px;
+            margin: 0;
+            font-weight: 500;
+        }
+        
+        .info-box {
+            background-color: #0a0a0a;
+            border-left: 4px solid #10b981;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 25px 0;
+        }
+        
+        .info-box h3 {
+            color: #10b981;
+            font-size: 16px;
+            font-weight: 600;
+            margin: 0 0 10px 0;
+        }
+        
+        .info-box p {
+            color: #ededed;
+            font-size: 14px;
+            line-height: 1.5;
+            margin: 0;
+        }
+        
+        /* Contact Details */
+        .contact-details {
+            background-color: #0a0a0a;
+            border-radius: 12px;
+            padding: 25px;
+            margin: 30px 0;
+        }
+        
+        .contact-details h3 {
+            color: #f59e0b;
+            font-size: 18px;
+            font-weight: 600;
+            margin: 0 0 15px 0;
+        }
+        
+        .detail-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+            color: #ededed;
+            font-size: 14px;
+        }
+        
+        .detail-icon {
+            width: 20px;
+            height: 20px;
+            margin-right: 12px;
+            color: #10b981;
+        }
+        
+        /* Footer */
+        .email-footer {
+            background-color: #0a0a0a;
+            padding: 30px;
+            text-align: center;
+            border-top: 1px solid #1a1a1a;
+        }
+        
+        .social-links {
+            margin: 20px 0;
+        }
+        
+        .social-link {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            margin: 0 8px;
+            background-color: #1a1a1a;
+            border-radius: 50%;
+            line-height: 40px;
+            text-decoration: none;
+            color: #f59e0b;
+            transition: background-color 0.3s;
+        }
+        
+        .social-link:hover {
+            background-color: #f59e0b;
+            color: #0a0a0a;
+        }
+        
+        .footer-text {
+            color: #666;
+            font-size: 12px;
+            line-height: 1.5;
+            margin: 10px 0;
+        }
+        
+        .footer-link {
+            color: #f59e0b;
+            text-decoration: none;
+        }
+        
+        .footer-link:hover {
+            text-decoration: underline;
+        }
+        
+        /* Responsive */
+        @media only screen and (max-width: 600px) {
+            .email-container {
+                width: 100% !important;
+            }
+            
+            .email-header,
+            .email-content,
+            .email-footer {
+                padding: 20px !important;
+            }
+            
+            .company-name {
+                font-size: 24px;
+            }
+            
+            .greeting {
+                font-size: 20px;
+            }
+            
+            .message {
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="background-color: #0a0a0a;">
+        <tr>
+            <td style="padding: 40px 20px;">
+                <table role="presentation" class="email-container" cellspacing="0" cellpadding="0" border="0" width="600" align="center">
+                    
+                    <!-- Header -->
+                    <tr>
+                        <td class="email-header">
+                            <div class="logo-container">
+                                <svg class="logo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+                                    <defs>
+                                        <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#1a1a1a" />
+                                            <stop offset="100%" stop-color="#0a0a0a" />
+                                        </linearGradient>
+                                    </defs>
+                                    <rect width="100" height="100" rx="20" fill="url(#logoGradient)" />
+                                    <path d="M26 30 L26 70 L36 70 L36 53 L55 70 L68 70 L45 50 L65 30 L52 30 L36 47 L36 30 Z" fill="#f59e0b" />
+                                    <path d="M60 40 C60 40, 72 45, 72 55 C72 65, 60 70, 60 70 L73 70 C73 70, 82 63, 82 55 C82 47, 73 40, 73 40 Z" fill="#10b981" />
+                                </svg>
+                            </div>
+                            <h1 class="company-name">Sascha Kohler</h1>
+                            <p class="tagline">Mental Trainer | <span class="highlight">Digital</span> Creator</p>
+                        </td>
+                    </tr>
+                    
+                    <!-- Content -->
+                    <tr>
+                        <td class="email-content">
+                            <h2 class="greeting">Vielen Dank für Ihre Nachricht!</h2>
+                            
+                            <p class="message">
+                                Ihre Kontaktanfrage ist bei mir eingegangen und ich freue mich über Ihr Interesse an meinen Dienstleistungen.
+                            </p>
+                            
+                            <div class="highlight-box">
+                                <h2>📅 Wir melden uns innerhalb von 24 Stunden</h2>
+                                <p>Ich werde mich persönlich mit Ihnen in Verbindung setzen, um das weitere Vorgehen zu besprechen.</p>
+                            </div>
+                            
+                            <p class="message">
+                                In der Zwischenzeit können Sie sich gerne auf meiner Website über die KLARE-Methode und meine Angebote informieren.
+                            </p>
+                            
+                            <div class="info-box">
+                                <h3>💡 Was passiert als Nächstes?</h3>
+                                <p>
+                                    1. Ich prüfe Ihre Anfrage im Detail<br>
+                                    2. Ich bereite ein individuelles Angebot für Sie vor<br>
+                                    3. Wir vereinbaren einen Termin für ein persönliches Gespräch<br>
+                                    4. Gemeinsam entwickeln wir Ihre maßgeschneiderte Lösung
+                                </p>
+                            </div>
+                            
+                            <div class="contact-details">
+                                <h3>📞 Kontaktinformationen</h3>
+                                <div class="detail-item">
+                                    <span class="detail-icon">✉️</span>
+                                    <span>office@sascha-kohler.at</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">🌐</span>
+                                    <span>vision.sascha-kohler.at</span>
+                                </div>
+                                <div class="detail-item">
+                                    <span class="detail-icon">📍</span>
+                                    <span>Österreich</span>
+                                </div>
+                            </div>
+                            
+                            <p class="message" style="margin-top: 30px;">
+                                Mit freundlichen Grüßen,<br>
+                                <strong style="color: #f59e0b;">Sascha Kohler</strong><br>
+                                <span style="color: #999; font-size: 14px;">Mental Trainer | Digital Creator</span>
+                            </p>
+                        </td>
+                    </tr>
+                    
+                    <!-- Footer -->
+                    <tr>
+                        <td class="email-footer">
+                            <div class="social-links">
+                                <a href="#" class="social-link">f</a>
+                                <a href="#" class="social-link">in</a>
+                                <a href="#" class="social-link">✉</a>
+                            </div>
+                            
+                            <p class="footer-text">
+                                © 2025 Sascha Kohler. Alle Rechte vorbehalten.
+                            </p>
+                            
+                            <p class="footer-text">
+                                <a href="https://vision.sascha-kohler.at/datenschutz" class="footer-link">Datenschutz</a> | 
+                                <a href="https://vision.sascha-kohler.at/impressum" class="footer-link">Impressum</a>
+                            </p>
+                            
+                            <p class="footer-text" style="margin-top: 20px;">
+                                Diese E-Mail wurde automatisch generiert. Bitte antworten Sie nicht direkt auf diese E-Mail.
+                            </p>
+                        </td>
+                    </tr>
+                    
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

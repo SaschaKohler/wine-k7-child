@@ -1,0 +1,7 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- White rounded square background -->
+  <rect x="30" y="30" width="140" height="140" rx="20" ry="20" fill="#ededed"/>
+  
+  <!-- SK Text -->
+  <text x="100" y="130" font-family="Arial, sans-serif" font-size="80" font-weight="bold" text-anchor="middle" fill="#0a0a0a">SK</text>
+</svg>

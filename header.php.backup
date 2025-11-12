@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html <?php language_attributes(); ?>>
+<head>
+    <meta charset="<?php bloginfo( 'charset' ); ?>">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <?php wp_head(); ?>
+</head>
+
+<body <?php body_class(); ?>>
+<?php wp_body_open(); ?>
+
+<!-- Wine K7 Custom Header -->
+<header class="wk7-header" id="wk7-header">
+    <div class="wk7-header-container">
+        <!-- Logo with Initials -->
+        <div class="wk7-header-logo">
+            <a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="wk7-logo-link">
+                <?php if ( has_custom_logo() ) : ?>
+                    <?php the_custom_logo(); ?>
+                <?php else : ?>
+                    <!-- Logo Box with Initials -->
+                    <div class="wk7-logo-box">
+                        SK
+                    </div>
+                    <div class="wk7-logo-text-wrapper">
+                        <div class="wk7-logo-name">Sascha Kohler</div>
+                        <div class="wk7-logo-subtitle">Kongruenz-Mentor</div>
+                    </div>
+                <?php endif; ?>
+            </a>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <nav class="wk7-header-nav">
+            <?php
+            wp_nav_menu( array(
+                'theme_location' => 'primary',
+                'menu_class'     => 'wk7-nav-menu',
+                'container'      => false,
+                'fallback_cb'    => 'wk7_default_menu',
+            ) );
+            ?>
+            <!-- CTA Button in Desktop Nav -->
+            <a href="#kontakt" class="wk7-nav-cta">
+                Erstgespräch
+            </a>
+        </nav>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="wk7-mobile-toggle" id="wk7-mobile-toggle" aria-label="Menu Toggle">
+            <svg class="wk7-menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+            <svg class="wk7-close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+    </div>
+
+    <!-- Mobile Navigation Dropdown -->
+    <div class="wk7-mobile-nav" id="wk7-mobile-nav">
+        <div class="wk7-mobile-nav-inner">
+            <?php
+            wp_nav_menu( array(
+                'theme_location' => 'primary',
+                'menu_class'     => 'wk7-mobile-menu',
+                'container'      => false,
+                'fallback_cb'    => 'wk7_default_menu',
+            ) );
+            ?>
+            <a href="#kontakt" class="wk7-mobile-cta">
+                Erstgespräch
+            </a>
+        </div>
+    </div>
+</header>
+
+<?php
+/**
+ * Fallback menu if no menu is set
+ */
+function wk7_default_menu() {
+    echo '<ul class="wk7-nav-menu">';
+    echo '<li><a href="' . esc_url( home_url( '/' ) ) . '">Home</a></li>';
+    echo '<li><a href="#methode">KLARE-Methode</a></li>';
+    echo '<li><a href="#services">Services</a></li>';
+    echo '<li><a href="#story">Über mich</a></li>';
+    echo '<li><a href="#kontakt">Kontakt</a></li>';
+    echo '</ul>';
+}
+?>
